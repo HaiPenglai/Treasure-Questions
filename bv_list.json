@@ -1,5 +1,191 @@
 [
   {
+    "bvid": "BV1ykkpzcEGz",
+    "title": "[243] MiniMax-M4：2.74T MoE与昇腾 950DT 推理，技术报告原文阅读【每天一个宝藏论文】",
+    "created": 1796366663,
+    "pic": "http://i1.hdslb.com/bfs/archive/36e10af1291479507f46534365afdc6456b89df7.png"
+  },
+  {
+    "bvid": "BV1sjsh6FEk6",
+    "title": "[242]. MLSys-2026-Best Paper精华论文串讲：SDFusionV2、LEANN、BLASST、ExecuTorch【每天一个宝藏论文】",
+    "created": 1796299200,
+    "pic": "http://i2.hdslb.com/bfs/archive/b2832e88c7f1ac1f95fd62d13f35e1df373a68cd.png"
+  },
+  {
+    "bvid": "BV1xusS62E35",
+    "title": "310. 如何可视化 DeepSeek MLA？（新版）【每天一个宝藏问题】",
+    "created": 1796299200,
+    "pic": "http://i1.hdslb.com/bfs/archive/b39e8a0d0d6a955fbf730d0874f0e5646393509e.png"
+  },
+  {
+    "bvid": "BV1aHsr6iEhY",
+    "title": "[241]. 算子开发智能体双篇串讲：谷歌的MaxKernel与陈天奇团队的CAKE【每天一个宝藏论文】",
+    "created": 1796212800,
+    "pic": "http://i1.hdslb.com/bfs/archive/1fb6494c72b80333f86e3c76c860eadc088623ac.png"
+  },
+  {
+    "bvid": "BV1GHsr6iEj1",
+    "title": "309. NSA逻辑上的注意力矩阵，究竟长什么样？【每天一个宝藏问题】",
+    "created": 1796212800,
+    "pic": "http://i1.hdslb.com/bfs/archive/bfa8e5f1bcbafe86d8a3ec3f8b6f2a2bef346925.png"
+  },
+  {
+    "bvid": "BV1zGs36cEo2",
+    "title": "[240]. Gemini 4 Argon：System Card 阅读【每天一个宝藏论文】",
+    "created": 1796126400,
+    "pic": "http://i0.hdslb.com/bfs/archive/23965b9d102616eada909879c3578076a488a513.png"
+  },
+  {
+    "bvid": "BV1nGs36cETF",
+    "title": "308. 强化学习=可以从反面教材学习的监督学习？【每天一个宝藏问题】",
+    "created": 1796126400,
+    "pic": "http://i1.hdslb.com/bfs/archive/097023c32e8d8ad75c261df1107f5e0d5500cb21.png"
+  },
+  {
+    "bvid": "BV1ZzsA6zEXj",
+    "title": "[239]. NitroGen：CVPR 2026 最佳论文荣誉提名，4 万小时游戏视频，练出一个通吃千款游戏的基础模型，论文阅读【每天一个宝藏论文】",
+    "created": 1796040000,
+    "pic": "http://i0.hdslb.com/bfs/archive/108d554c4e67161fe9f8388ca4ad8bb5307e338f.png"
+  },
+  {
+    "bvid": "BV1fzsA6zEY8",
+    "title": "307. LoRA 可视化对应的代码实现是什么样的？【每天一个宝藏问题】",
+    "created": 1796040000,
+    "pic": "http://i0.hdslb.com/bfs/archive/440c4286248aad07de6b7660fde1ea48fe07464c.png"
+  },
+  {
+    "bvid": "BV17usE6jERr",
+    "title": "306. DSA逻辑上的注意力矩阵，究竟长什么样？【每天一个宝藏问题】",
+    "created": 1795953600,
+    "pic": "http://i1.hdslb.com/bfs/archive/b955d58ae0eb728057c50312b725781da4c3e1d4.png"
+  },
+  {
+    "bvid": "BV1ZusE6LE4P",
+    "title": "[238]. Drifting：NeurIPS 2026 Oral，1 步生成打 250 步扩散，把生成模型变成一次前向，论文阅读【每天一个宝藏论文】",
+    "created": 1795953600,
+    "pic": "http://i2.hdslb.com/bfs/archive/42695302c27f4c49b47ef697a789c50d6623ca48.png"
+  },
+  {
+    "bvid": "BV1o2Wk65EKf",
+    "title": "[237]. GPT-6 Astra：System Card 阅读【每天一个宝藏论文】",
+    "created": 1795867200,
+    "pic": "http://i0.hdslb.com/bfs/archive/19e3e2953aa53890ed40eb4988475a8028259c1f.png"
+  },
+  {
+    "bvid": "BV1o2Wk65EKz",
+    "title": "305. 为什么滑动窗口注意力的感受野会像卷积一样逐层扩大？【每天一个宝藏问题】",
+    "created": 1795867200,
+    "pic": "http://i1.hdslb.com/bfs/archive/946025093c1a18294d1aa84e8c24c169a121b96e.png"
+  },
+  {
+    "bvid": "BV1uDWi6EEX8",
+    "title": "304. 什么是DeltaNet？【每天一个宝藏问题】",
+    "created": 1795780800,
+    "pic": "http://i0.hdslb.com/bfs/archive/dea8dffb8abf0b96f33eec7a714a14a8e52601b3.png"
+  },
+  {
+    "bvid": "BV1L7Wq6fEUP",
+    "title": "[236]. OmniRetarget：ICRA 2026 最佳论文，人类动作变机器人训练数据，宇树 G1 零样本跑酷搬箱子，论文阅读【每天一个宝藏论文】",
+    "created": 1795780800,
+    "pic": "http://i2.hdslb.com/bfs/archive/c949caa365ae05d69749f64592d10f623a885ec2.png"
+  },
+  {
+    "bvid": "BV1v7Wq6fEDT",
+    "title": "303. 为什么滑动窗口注意力的窗口大小是4K≠上下文长度是4K？【每天一个宝藏问题】",
+    "created": 1795694400,
+    "pic": "http://i0.hdslb.com/bfs/archive/22c329c6d8b90586dae5eb6b28fc35d48479458d.png"
+  },
+  {
+    "bvid": "BV1RjW26nEL3",
+    "title": "[235]. Don't Read Everything：EMNLP 2026 最佳论文，只改线性注意力的读取端，论文阅读【每天一个宝藏论文】",
+    "created": 1795694400,
+    "pic": "http://i1.hdslb.com/bfs/archive/ff2c20183b5c096e159ad59c42eed23645b80f50.png"
+  },
+  {
+    "bvid": "BV1djW26HEVb",
+    "title": "[234]. GLM-5.4：Loop Transformer 架构阅读，和DS1017打得有来有回，还是有雷霆大思考【每天一个宝藏论文】",
+    "created": 1795608000,
+    "pic": "http://i1.hdslb.com/bfs/archive/80932244d9fc1a66dc3bebc896dd9baa5e46331d.png"
+  },
+  {
+    "bvid": "BV1fmWy6HEnT",
+    "title": "302. GLM 5.4的Loop Transformer是如何Loop的？【每天一个宝藏问题】",
+    "created": 1795608000,
+    "pic": "http://i2.hdslb.com/bfs/archive/48a8396091acb2854e911bbc007010ff8eac806b.png"
+  },
+  {
+    "bvid": "BV15jW26HE1J",
+    "title": "[233]. Claude Opus 5.5：System Card 阅读【每天一个宝藏论文】",
+    "created": 1795521600,
+    "pic": "http://i2.hdslb.com/bfs/archive/cba543813facb7511ef132fc2bb1ae1298b471da.png"
+  },
+  {
+    "bvid": "BV1FdWT6HEe3",
+    "title": "301. 为什么高维空间中任意两个随机向量几乎必然垂直？【每天一个宝藏问题】",
+    "created": 1795521600,
+    "pic": "http://i1.hdslb.com/bfs/archive/fc353694935324a3292035548de3118c48ec9394.png"
+  },
+  {
+    "bvid": "BV1BGWx6YEWe",
+    "title": "300. prefill和decode的KV Cache是如何堆积的？(新版)【每天一个宝藏问题】",
+    "created": 1795435200,
+    "pic": "http://i0.hdslb.com/bfs/archive/74ebf50c2a5ddbf5b9d84b9a14fabb56b4096c65.png"
+  },
+  {
+    "bvid": "BV14bWH6KE6y",
+    "title": "[232]. CoT 忠实度：研究探针检查发现思维链与内部策略经常不一致，论文精读【每天一个宝藏论文】",
+    "created": 1795435200,
+    "pic": "http://i2.hdslb.com/bfs/archive/e44a11ffbad0916dcdacb95804fb5c0047bd15e2.png"
+  },
+  {
+    "bvid": "BV1eJWx6ZEXr",
+    "title": "299. 如何用Scaling Law预测模型变大后的表现？【每天一个宝藏问题】",
+    "created": 1795348800,
+    "pic": "http://i1.hdslb.com/bfs/archive/d0fa74da8aecc653d97052feb7c1f20497444c18.png"
+  },
+  {
+    "bvid": "BV1Qk4n6EEVw",
+    "title": "[231]. dLLM KV Quantization：扩散大模型 KV Cache 量化，先重建揭示轨迹再定精度，论文精读【每天一个宝藏论文】",
+    "created": 1795348800,
+    "pic": "http://i2.hdslb.com/bfs/archive/845c60ef935746a04e4e1f87b52a60319d9ad34e.png"
+  },
+  {
+    "bvid": "BV14bWH6KErv",
+    "title": "298. 为什么PPO用rA，策略梯度却用Alogp？【每天一个宝藏问题】",
+    "created": 1795262400,
+    "pic": "http://i0.hdslb.com/bfs/archive/c6aa3154f5ef0e37ba0d143d6bb3c134b5a86d70.png"
+  },
+  {
+    "bvid": "BV1tS4n6CEdi",
+    "title": "[230]. Muon 稳定边缘：Muon 超经典稳定阈值十几倍仍能稳定训练，论文精读【每天一个宝藏论文】",
+    "created": 1795262400,
+    "pic": "http://i1.hdslb.com/bfs/archive/53ef3a7783380f9377009280557772df422d4b72.png"
+  },
+  {
+    "bvid": "BV14bWH6KErM",
+    "title": "297. 为什么推理 prefill 必须加上和训练时一样的因果掩码？【每天一个宝藏问题】",
+    "created": 1795176000,
+    "pic": "http://i2.hdslb.com/bfs/archive/d785b3da3a03ee33ed8718f03d5fe8a9cee7b1b5.png"
+  },
+  {
+    "bvid": "BV1tS4n6CEeG",
+    "title": "[229]. LMs Improve LMs：让大模型自己提训练改进方案，研究世界模型当奖励，论文精读【每天一个宝藏论文】",
+    "created": 1795176000,
+    "pic": "http://i1.hdslb.com/bfs/archive/f3793402bf43ca71a6e37aaec3e8682cc16e8c52.png"
+  },
+  {
+    "bvid": "BV1x8WH6vE9Z",
+    "title": "296. 为什么交叉熵梯度相当于特殊的策略梯度？(新版)【每天一个宝藏问题】",
+    "created": 1795089600,
+    "pic": "http://i2.hdslb.com/bfs/archive/f05af2cb4a72b1b6cb144d94517bfe56ece2e135.png"
+  },
+  {
+    "bvid": "BV1bS4n6CEc7",
+    "title": "[228]. Single Algorithm Training：一个算法训完整个基座，预训练 SFT RL 不再分阶段，论文精读【每天一个宝藏论文】",
+    "created": 1795089600,
+    "pic": "http://i1.hdslb.com/bfs/archive/8eb4c00ba824a04d922eb2c8bbd497e83af3502b.png"
+  },
+  {
     "bvid": "BV1x8WH6vEqd",
     "title": "295. prefill为什么不能像decode一样，Q 只算末尾 token 的，但 KV 全部算？【每天一个宝藏问题】",
     "created": 1795003200,

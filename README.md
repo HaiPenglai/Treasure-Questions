@@ -4,9 +4,129 @@
 - **使用方法**：点击**宝藏论文链接大全**文件夹可阅读所有论文，点击**观看视频**可跳转到b站视频。
 - **问题系列**：「每天一个宝藏问题」「宝藏问题动画版」「宝藏问题一口气看完」共享每日一个发布时间，统一收录在下方问题栏目，按发布时间倒序排列，新发布的在前。封面通过 `python bilibili_cover_extractor.py` 自动下载。
 - **下载方式**：点击右上角的`<>code`按钮，选择`Download Zip`。或直接`git clone`。
-- **迄今为止**：已经整理了**273**个宝藏问题`手稿`和**220**篇宝藏论文的`参考文献`。
+- **迄今为止**：已经整理了**288**个宝藏问题`手稿`和**236**篇宝藏论文的`参考文献`。
 
 ## 每天一个宝藏问题
+
+### 310. 如何可视化 DeepSeek MLA？（新版）【每天一个宝藏问题】
+- 观看视频：[视频BV1xusS62E35](https://www.bilibili.com/video/BV1xusS62E35)
+- 查看封面：[图片BV1xusS62E35](./assets/questions/BV1xusS62E35.jpg)
+
+[![](./assets/questions/BV1xusS62E35.jpg)](https://www.bilibili.com/video/BV1xusS62E35)
+
+---
+
+### 309. NSA逻辑上的注意力矩阵，究竟长什么样？【每天一个宝藏问题】
+- 观看视频：[视频BV1GHsr6iEj1](https://www.bilibili.com/video/BV1GHsr6iEj1)
+- 查看封面：[图片BV1GHsr6iEj1](./assets/questions/BV1GHsr6iEj1.jpg)
+
+[![](./assets/questions/BV1GHsr6iEj1.jpg)](https://www.bilibili.com/video/BV1GHsr6iEj1)
+
+---
+
+### 308. 强化学习=可以从反面教材学习的监督学习？【每天一个宝藏问题】
+- 观看视频：[视频BV1nGs36cETF](https://www.bilibili.com/video/BV1nGs36cETF)
+- 查看封面：[图片BV1nGs36cETF](./assets/questions/BV1nGs36cETF.jpg)
+
+[![](./assets/questions/BV1nGs36cETF.jpg)](https://www.bilibili.com/video/BV1nGs36cETF)
+
+---
+
+### 307. LoRA 可视化对应的代码实现是什么样的？【每天一个宝藏问题】
+- 观看视频：[视频BV1fzsA6zEY8](https://www.bilibili.com/video/BV1fzsA6zEY8)
+- 查看封面：[图片BV1fzsA6zEY8](./assets/questions/BV1fzsA6zEY8.jpg)
+
+[![](./assets/questions/BV1fzsA6zEY8.jpg)](https://www.bilibili.com/video/BV1fzsA6zEY8)
+
+---
+
+### 306. DSA逻辑上的注意力矩阵，究竟长什么样？【每天一个宝藏问题】
+- 观看视频：[视频BV17usE6jERr](https://www.bilibili.com/video/BV17usE6jERr)
+- 查看封面：[图片BV17usE6jERr](./assets/questions/BV17usE6jERr.jpg)
+
+[![](./assets/questions/BV17usE6jERr.jpg)](https://www.bilibili.com/video/BV17usE6jERr)
+
+---
+
+### 305. 为什么滑动窗口注意力的感受野会像卷积一样逐层扩大？【每天一个宝藏问题】
+- 观看视频：[视频BV1o2Wk65EKz](https://www.bilibili.com/video/BV1o2Wk65EKz)
+- 查看封面：[图片BV1o2Wk65EKz](./assets/questions/BV1o2Wk65EKz.jpg)
+
+[![](./assets/questions/BV1o2Wk65EKz.jpg)](https://www.bilibili.com/video/BV1o2Wk65EKz)
+
+---
+
+### 304. 什么是DeltaNet？【每天一个宝藏问题】
+- 观看视频：[视频BV1uDWi6EEX8](https://www.bilibili.com/video/BV1uDWi6EEX8)
+- 查看封面：[图片BV1uDWi6EEX8](./assets/questions/BV1uDWi6EEX8.jpg)
+
+[![](./assets/questions/BV1uDWi6EEX8.jpg)](https://www.bilibili.com/video/BV1uDWi6EEX8)
+
+---
+
+### 303. 为什么滑动窗口注意力的窗口大小是4K≠上下文长度是4K？【每天一个宝藏问题】
+- 观看视频：[视频BV1v7Wq6fEDT](https://www.bilibili.com/video/BV1v7Wq6fEDT)
+- 查看封面：[图片BV1v7Wq6fEDT](./assets/questions/BV1v7Wq6fEDT.jpg)
+
+[![](./assets/questions/BV1v7Wq6fEDT.jpg)](https://www.bilibili.com/video/BV1v7Wq6fEDT)
+
+---
+
+### 302. GLM 5.4的Loop Transformer是如何Loop的？【每天一个宝藏问题】
+- 观看视频：[视频BV1fmWy6HEnT](https://www.bilibili.com/video/BV1fmWy6HEnT)
+- 查看封面：[图片BV1fmWy6HEnT](./assets/questions/BV1fmWy6HEnT.jpg)
+
+[![](./assets/questions/BV1fmWy6HEnT.jpg)](https://www.bilibili.com/video/BV1fmWy6HEnT)
+
+---
+
+### 301. 为什么高维空间中任意两个随机向量几乎必然垂直？【每天一个宝藏问题】
+- 观看视频：[视频BV1FdWT6HEe3](https://www.bilibili.com/video/BV1FdWT6HEe3)
+- 查看封面：[图片BV1FdWT6HEe3](./assets/questions/BV1FdWT6HEe3.jpg)
+
+[![](./assets/questions/BV1FdWT6HEe3.jpg)](https://www.bilibili.com/video/BV1FdWT6HEe3)
+
+---
+
+### 300. prefill和decode的KV Cache是如何堆积的？(新版)【每天一个宝藏问题】
+- 观看视频：[视频BV1BGWx6YEWe](https://www.bilibili.com/video/BV1BGWx6YEWe)
+- 查看封面：[图片BV1BGWx6YEWe](./assets/questions/BV1BGWx6YEWe.jpg)
+
+[![](./assets/questions/BV1BGWx6YEWe.jpg)](https://www.bilibili.com/video/BV1BGWx6YEWe)
+
+---
+
+### 299. 如何用Scaling Law预测模型变大后的表现？【每天一个宝藏问题】
+- 观看视频：[视频BV1eJWx6ZEXr](https://www.bilibili.com/video/BV1eJWx6ZEXr)
+- 查看封面：[图片BV1eJWx6ZEXr](./assets/questions/BV1eJWx6ZEXr.jpg)
+
+[![](./assets/questions/BV1eJWx6ZEXr.jpg)](https://www.bilibili.com/video/BV1eJWx6ZEXr)
+
+---
+
+### 298. 为什么PPO用rA，策略梯度却用Alogp？【每天一个宝藏问题】
+- 观看视频：[视频BV14bWH6KErv](https://www.bilibili.com/video/BV14bWH6KErv)
+- 查看封面：[图片BV14bWH6KErv](./assets/questions/BV14bWH6KErv.jpg)
+
+[![](./assets/questions/BV14bWH6KErv.jpg)](https://www.bilibili.com/video/BV14bWH6KErv)
+
+---
+
+### 297. 为什么推理 prefill 必须加上和训练时一样的因果掩码？【每天一个宝藏问题】
+- 观看视频：[视频BV14bWH6KErM](https://www.bilibili.com/video/BV14bWH6KErM)
+- 查看封面：[图片BV14bWH6KErM](./assets/questions/BV14bWH6KErM.jpg)
+
+[![](./assets/questions/BV14bWH6KErM.jpg)](https://www.bilibili.com/video/BV14bWH6KErM)
+
+---
+
+### 296. 为什么交叉熵梯度相当于特殊的策略梯度？(新版)【每天一个宝藏问题】
+- 观看视频：[视频BV1x8WH6vE9Z](https://www.bilibili.com/video/BV1x8WH6vE9Z)
+- 查看封面：[图片BV1x8WH6vE9Z](./assets/questions/BV1x8WH6vE9Z.jpg)
+
+[![](./assets/questions/BV1x8WH6vE9Z.jpg)](https://www.bilibili.com/video/BV1x8WH6vE9Z)
+
+---
 
 ### 295. prefill为什么不能像decode一样，Q 只算末尾 token 的，但 KV 全部算？【每天一个宝藏问题】
 - 观看视频：[视频BV1x8WH6vEqd](https://www.bilibili.com/video/BV1x8WH6vEqd)
@@ -2379,6 +2499,134 @@
 ---
 
 ## 每天一个宝藏论文
+
+### [243] MiniMax-M4：2.74T MoE与昇腾 950DT 推理，技术报告原文阅读【每天一个宝藏论文】
+- 观看视频：[视频BV1ykkpzcEGz](https://www.bilibili.com/video/BV1ykkpzcEGz)
+- 查看封面：[图片BV1ykkpzcEGz](./assets/papers/BV1ykkpzcEGz.jpg)
+
+[![](./assets/papers/BV1ykkpzcEGz.jpg)](https://www.bilibili.com/video/BV1ykkpzcEGz)
+
+---
+
+### [242]. MLSys-2026-Best Paper精华论文串讲：SDFusionV2、LEANN、BLASST、ExecuTorch【每天一个宝藏论文】
+- 观看视频：[视频BV1sjsh6FEk6](https://www.bilibili.com/video/BV1sjsh6FEk6)
+- 查看封面：[图片BV1sjsh6FEk6](./assets/papers/BV1sjsh6FEk6.jpg)
+
+[![](./assets/papers/BV1sjsh6FEk6.jpg)](https://www.bilibili.com/video/BV1sjsh6FEk6)
+
+---
+
+### [241]. 算子开发智能体双篇串讲：谷歌的MaxKernel与陈天奇团队的CAKE【每天一个宝藏论文】
+- 观看视频：[视频BV1aHsr6iEhY](https://www.bilibili.com/video/BV1aHsr6iEhY)
+- 查看封面：[图片BV1aHsr6iEhY](./assets/papers/BV1aHsr6iEhY.jpg)
+
+[![](./assets/papers/BV1aHsr6iEhY.jpg)](https://www.bilibili.com/video/BV1aHsr6iEhY)
+
+---
+
+### [240]. Gemini 4 Argon：System Card 阅读【每天一个宝藏论文】
+- 观看视频：[视频BV1zGs36cEo2](https://www.bilibili.com/video/BV1zGs36cEo2)
+- 查看封面：[图片BV1zGs36cEo2](./assets/papers/BV1zGs36cEo2.jpg)
+
+[![](./assets/papers/BV1zGs36cEo2.jpg)](https://www.bilibili.com/video/BV1zGs36cEo2)
+
+---
+
+### [239]. NitroGen：CVPR 2026 最佳论文荣誉提名，4 万小时游戏视频，练出一个通吃千款游戏的基础模型，论文阅读【每天一个宝藏论文】
+- 观看视频：[视频BV1ZzsA6zEXj](https://www.bilibili.com/video/BV1ZzsA6zEXj)
+- 查看封面：[图片BV1ZzsA6zEXj](./assets/papers/BV1ZzsA6zEXj.jpg)
+
+[![](./assets/papers/BV1ZzsA6zEXj.jpg)](https://www.bilibili.com/video/BV1ZzsA6zEXj)
+
+---
+
+### [238]. Drifting：NeurIPS 2026 Oral，1 步生成打 250 步扩散，把生成模型变成一次前向，论文阅读【每天一个宝藏论文】
+- 观看视频：[视频BV1ZusE6LE4P](https://www.bilibili.com/video/BV1ZusE6LE4P)
+- 查看封面：[图片BV1ZusE6LE4P](./assets/papers/BV1ZusE6LE4P.jpg)
+
+[![](./assets/papers/BV1ZusE6LE4P.jpg)](https://www.bilibili.com/video/BV1ZusE6LE4P)
+
+---
+
+### [237]. GPT-6 Astra：System Card 阅读【每天一个宝藏论文】
+- 观看视频：[视频BV1o2Wk65EKf](https://www.bilibili.com/video/BV1o2Wk65EKf)
+- 查看封面：[图片BV1o2Wk65EKf](./assets/papers/BV1o2Wk65EKf.jpg)
+
+[![](./assets/papers/BV1o2Wk65EKf.jpg)](https://www.bilibili.com/video/BV1o2Wk65EKf)
+
+---
+
+### [236]. OmniRetarget：ICRA 2026 最佳论文，人类动作变机器人训练数据，宇树 G1 零样本跑酷搬箱子，论文阅读【每天一个宝藏论文】
+- 观看视频：[视频BV1L7Wq6fEUP](https://www.bilibili.com/video/BV1L7Wq6fEUP)
+- 查看封面：[图片BV1L7Wq6fEUP](./assets/papers/BV1L7Wq6fEUP.jpg)
+
+[![](./assets/papers/BV1L7Wq6fEUP.jpg)](https://www.bilibili.com/video/BV1L7Wq6fEUP)
+
+---
+
+### [235]. Don't Read Everything：EMNLP 2026 最佳论文，只改线性注意力的读取端，论文阅读【每天一个宝藏论文】
+- 观看视频：[视频BV1RjW26nEL3](https://www.bilibili.com/video/BV1RjW26nEL3)
+- 查看封面：[图片BV1RjW26nEL3](./assets/papers/BV1RjW26nEL3.jpg)
+
+[![](./assets/papers/BV1RjW26nEL3.jpg)](https://www.bilibili.com/video/BV1RjW26nEL3)
+
+---
+
+### [234]. GLM-5.4：Loop Transformer 架构阅读，和DS1017打得有来有回，还是有雷霆大思考【每天一个宝藏论文】
+- 观看视频：[视频BV1djW26HEVb](https://www.bilibili.com/video/BV1djW26HEVb)
+- 查看封面：[图片BV1djW26HEVb](./assets/papers/BV1djW26HEVb.jpg)
+
+[![](./assets/papers/BV1djW26HEVb.jpg)](https://www.bilibili.com/video/BV1djW26HEVb)
+
+---
+
+### [233]. Claude Opus 5.5：System Card 阅读【每天一个宝藏论文】
+- 观看视频：[视频BV15jW26HE1J](https://www.bilibili.com/video/BV15jW26HE1J)
+- 查看封面：[图片BV15jW26HE1J](./assets/papers/BV15jW26HE1J.jpg)
+
+[![](./assets/papers/BV15jW26HE1J.jpg)](https://www.bilibili.com/video/BV15jW26HE1J)
+
+---
+
+### [232]. CoT 忠实度：研究探针检查发现思维链与内部策略经常不一致，论文精读【每天一个宝藏论文】
+- 观看视频：[视频BV14bWH6KE6y](https://www.bilibili.com/video/BV14bWH6KE6y)
+- 查看封面：[图片BV14bWH6KE6y](./assets/papers/BV14bWH6KE6y.jpg)
+
+[![](./assets/papers/BV14bWH6KE6y.jpg)](https://www.bilibili.com/video/BV14bWH6KE6y)
+
+---
+
+### [231]. dLLM KV Quantization：扩散大模型 KV Cache 量化，先重建揭示轨迹再定精度，论文精读【每天一个宝藏论文】
+- 观看视频：[视频BV1Qk4n6EEVw](https://www.bilibili.com/video/BV1Qk4n6EEVw)
+- 查看封面：[图片BV1Qk4n6EEVw](./assets/papers/BV1Qk4n6EEVw.jpg)
+
+[![](./assets/papers/BV1Qk4n6EEVw.jpg)](https://www.bilibili.com/video/BV1Qk4n6EEVw)
+
+---
+
+### [230]. Muon 稳定边缘：Muon 超经典稳定阈值十几倍仍能稳定训练，论文精读【每天一个宝藏论文】
+- 观看视频：[视频BV1tS4n6CEdi](https://www.bilibili.com/video/BV1tS4n6CEdi)
+- 查看封面：[图片BV1tS4n6CEdi](./assets/papers/BV1tS4n6CEdi.jpg)
+
+[![](./assets/papers/BV1tS4n6CEdi.jpg)](https://www.bilibili.com/video/BV1tS4n6CEdi)
+
+---
+
+### [229]. LMs Improve LMs：让大模型自己提训练改进方案，研究世界模型当奖励，论文精读【每天一个宝藏论文】
+- 观看视频：[视频BV1tS4n6CEeG](https://www.bilibili.com/video/BV1tS4n6CEeG)
+- 查看封面：[图片BV1tS4n6CEeG](./assets/papers/BV1tS4n6CEeG.jpg)
+
+[![](./assets/papers/BV1tS4n6CEeG.jpg)](https://www.bilibili.com/video/BV1tS4n6CEeG)
+
+---
+
+### [228]. Single Algorithm Training：一个算法训完整个基座，预训练 SFT RL 不再分阶段，论文精读【每天一个宝藏论文】
+- 观看视频：[视频BV1bS4n6CEc7](https://www.bilibili.com/video/BV1bS4n6CEc7)
+- 查看封面：[图片BV1bS4n6CEc7](./assets/papers/BV1bS4n6CEc7.jpg)
+
+[![](./assets/papers/BV1bS4n6CEc7.jpg)](https://www.bilibili.com/video/BV1bS4n6CEc7)
+
+---
 
 ### [227]. LSA：把 KV 压进隐空间再选块，GLM 测试 prefill 提速 22.7 倍，论文精读【每天一个宝藏论文】
 - 观看视频：[视频BV1tS4n6CEMJ](https://www.bilibili.com/video/BV1tS4n6CEMJ)

@@ -1,4 +1,120 @@
 # 宝藏论文链接大全
+### [243] MiniMax-M4：2.74T MoE与昇腾 950DT 推理，技术报告原文阅读【每天一个宝藏论文】
+- 观看视频：[BV1ykkpzcEGz](https://www.bilibili.com/video/BV1ykkpzcEGz)
+
+- 阅读论文：[MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/docs/MiniMax_M4_Technical_Report.pdf)
+
+---
+
+### [242]. MLSys-2026-Best Paper精华论文串讲：SDFusionV2、LEANN、BLASST、ExecuTorch【每天一个宝藏论文】
+- 观看视频：[BV1sjsh6FEk6](https://www.bilibili.com/video/BV1sjsh6FEk6)
+
+- 阅读论文：[StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation](https://arxiv.org/pdf/2511.07399)
+- 阅读论文：[LEANN: A Low-Storage Overhead Vector Index](https://arxiv.org/pdf/2506.08276)
+- 阅读论文：[BLASST: Dynamic BLocked Attention Sparsity via Softmax Thresholding](https://arxiv.org/pdf/2512.12087)
+- 阅读论文：[ExecuTorch -- A Unified PyTorch Solution to Run AI Models On-Device](https://arxiv.org/pdf/2605.08195)
+
+---
+
+### [241]. 算子开发智能体双篇串讲：谷歌的MaxKernel与陈天奇团队的CAKE【每天一个宝藏论文】
+- 观看视频：[BV1aHsr6iEhY](https://www.bilibili.com/video/BV1aHsr6iEhY)
+
+- 阅读论文：[MaxKernel: Agentic Kernel Generation for TPUs](https://arxiv.org/pdf/2609.04523)
+- 阅读论文：[CAKE: Compiler-Agent Co-Design for Frontier Kernel Evolution](https://arxiv.org/pdf/2608.12629)
+
+---
+
+### [240]. Gemini 4 Argon：System Card 阅读【每天一个宝藏论文】
+- 观看视频：[BV1zGs36cEo2](https://www.bilibili.com/video/BV1zGs36cEo2)
+
+- 阅读论文：[Gemini 4 Argon Model Card](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf)
+
+---
+
+### [239]. NitroGen：CVPR 2026 最佳论文荣誉提名，4 万小时游戏视频，练出一个通吃千款游戏的基础模型，论文阅读【每天一个宝藏论文】
+- 观看视频：[BV1ZzsA6zEXj](https://www.bilibili.com/video/BV1ZzsA6zEXj)
+
+- 阅读论文：[NitroGen: An Open Foundation Model for Generalist Gaming Agents](https://arxiv.org/pdf/2601.02427)
+
+---
+
+### [238]. Drifting：NeurIPS 2026 Oral，1 步生成打 250 步扩散，把生成模型变成一次前向，论文阅读【每天一个宝藏论文】
+- 观看视频：[BV1ZusE6LE4P](https://www.bilibili.com/video/BV1ZusE6LE4P)
+
+- 阅读论文：[Generative Modeling via Drifting](https://arxiv.org/pdf/2602.04770)
+
+---
+
+### [237]. GPT-6 Astra：System Card 阅读【每天一个宝藏论文】
+- 观看视频：[BV1o2Wk65EKf](https://www.bilibili.com/video/BV1o2Wk65EKf)
+
+- 阅读论文：[GPT-6 Astra System Card](https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf)
+
+---
+
+### [236]. OmniRetarget：ICRA 2026 最佳论文，人类动作变机器人训练数据，宇树 G1 零样本跑酷搬箱子，论文阅读【每天一个宝藏论文】
+- 观看视频：[BV1L7Wq6fEUP](https://www.bilibili.com/video/BV1L7Wq6fEUP)
+
+- 阅读论文：[OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction](https://arxiv.org/pdf/2509.26633)
+
+---
+
+### [235]. Don't Read Everything：EMNLP 2026 最佳论文，只改线性注意力的读取端，论文阅读【每天一个宝藏论文】
+- 观看视频：[BV1RjW26nEL3](https://www.bilibili.com/video/BV1RjW26nEL3)
+
+- 阅读论文：[Don't Read Everything: A Curvature-Conditioned Query for Linear Attention](https://arxiv.org/pdf/2606.01294)
+
+---
+
+### [234]. GLM-5.4：Loop Transformer 架构阅读，和DS1017打得有来有回，还是有雷霆大思考【每天一个宝藏论文】
+- 观看视频：[BV1djW26HEVb](https://www.bilibili.com/video/BV1djW26HEVb)
+
+- 阅读论文：[GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://z.ai/blog/glm-5.4?lang=en)
+
+---
+
+### [233]. Claude Opus 5.5：System Card 阅读【每天一个宝藏论文】
+- 观看视频：[BV15jW26HE1J](https://www.bilibili.com/video/BV15jW26HE1J)
+
+- 阅读论文：[System Card: Claude Opus 5.5](https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf)
+
+---
+
+### [232]. CoT 忠实度：研究探针检查发现思维链与内部策略经常不一致，论文精读【每天一个宝藏论文】
+- 观看视频：[BV14bWH6KE6y](https://www.bilibili.com/video/BV14bWH6KE6y)
+
+- 阅读论文：[MAKING LLMS SAY WHAT THEY THINK: MEASURING AND IMPROVING COT-INTERPRETABILITY ALIGNMENT](https://arxiv.org/pdf/2609.38972)
+
+---
+
+### [231]. dLLM KV Quantization：扩散大模型 KV Cache 量化，先重建揭示轨迹再定精度，论文精读【每天一个宝藏论文】
+- 观看视频：[BV1Qk4n6EEVw](https://www.bilibili.com/video/BV1Qk4n6EEVw)
+
+- 阅读论文：[KV Cache Quantization for Diffusion Language Models](https://arxiv.org/pdf/2610.39853)
+
+---
+
+### [230]. Muon 稳定边缘：Muon 超经典稳定阈值十几倍仍能稳定训练，论文精读【每天一个宝藏论文】
+- 观看视频：[BV1tS4n6CEdi](https://www.bilibili.com/video/BV1tS4n6CEdi)
+
+- 阅读论文：[Muon Operates Beyond the Edge of Stability](https://arxiv.org/pdf/2610.24305)
+
+---
+
+### [229]. LMs Improve LMs：让大模型自己提训练改进方案，研究世界模型当奖励，论文精读【每天一个宝藏论文】
+- 观看视频：[BV1tS4n6CEeG](https://www.bilibili.com/video/BV1tS4n6CEeG)
+
+- 阅读论文：[Language Models Learn to Improve Language Models](https://arxiv.org/pdf/2610.23344)
+
+---
+
+### [228]. Single Algorithm Training：一个算法训完整个基座，预训练 SFT RL 不再分阶段，论文精读【每天一个宝藏论文】
+- 观看视频：[BV1bS4n6CEc7](https://www.bilibili.com/video/BV1bS4n6CEc7)
+
+- 阅读论文：[Training Foundation Models with a Single Algorithm](https://arxiv.org/pdf/2610.40564)
+
+---
+
 ### [227]. LSA：把 KV 压进隐空间再选块，GLM 测试 prefill 提速 22.7 倍，论文精读【每天一个宝藏论文】
 - 观看视频：[BV1tS4n6CEMJ](https://www.bilibili.com/video/BV1tS4n6CEMJ)
 

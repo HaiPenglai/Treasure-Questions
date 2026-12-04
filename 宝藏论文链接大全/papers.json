@@ -1,5 +1,197 @@
 [
   {
+    "video_id": 243,
+    "video_title": "[243] MiniMax-M4：2.74T MoE与昇腾 950DT 推理，技术报告原文阅读【每天一个宝藏论文】",
+    "bvid": "BV1ykkpzcEGz",
+    "papers": [
+      {
+        "paper_title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+        "paper_link": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/docs/MiniMax_M4_Technical_Report.pdf"
+      }
+    ]
+  },
+  {
+    "video_id": 242,
+    "video_title": "[242]. MLSys-2026-Best Paper精华论文串讲：SDFusionV2、LEANN、BLASST、ExecuTorch【每天一个宝藏论文】",
+    "bvid": "BV1sjsh6FEk6",
+    "papers": [
+      {
+        "paper_title": "StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation",
+        "paper_link": "https://arxiv.org/pdf/2511.07399"
+      },
+      {
+        "paper_title": "LEANN: A Low-Storage Overhead Vector Index",
+        "paper_link": "https://arxiv.org/pdf/2506.08276"
+      },
+      {
+        "paper_title": "BLASST: Dynamic BLocked Attention Sparsity via Softmax Thresholding",
+        "paper_link": "https://arxiv.org/pdf/2512.12087"
+      },
+      {
+        "paper_title": "ExecuTorch -- A Unified PyTorch Solution to Run AI Models On-Device",
+        "paper_link": "https://arxiv.org/pdf/2605.08195"
+      }
+    ]
+  },
+  {
+    "video_id": 241,
+    "video_title": "[241]. 算子开发智能体双篇串讲：谷歌的MaxKernel与陈天奇团队的CAKE【每天一个宝藏论文】",
+    "bvid": "BV1aHsr6iEhY",
+    "papers": [
+      {
+        "paper_title": "MaxKernel: Agentic Kernel Generation for TPUs",
+        "paper_link": "https://arxiv.org/pdf/2609.04523"
+      },
+      {
+        "paper_title": "CAKE: Compiler-Agent Co-Design for Frontier Kernel Evolution",
+        "paper_link": "https://arxiv.org/pdf/2608.12629"
+      }
+    ]
+  },
+  {
+    "video_id": 240,
+    "video_title": "[240]. Gemini 4 Argon：System Card 阅读【每天一个宝藏论文】",
+    "bvid": "BV1zGs36cEo2",
+    "papers": [
+      {
+        "paper_title": "Gemini 4 Argon Model Card",
+        "paper_link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf"
+      }
+    ]
+  },
+  {
+    "video_id": 239,
+    "video_title": "[239]. NitroGen：CVPR 2026 最佳论文荣誉提名，4 万小时游戏视频，练出一个通吃千款游戏的基础模型，论文阅读【每天一个宝藏论文】",
+    "bvid": "BV1ZzsA6zEXj",
+    "papers": [
+      {
+        "paper_title": "NitroGen: An Open Foundation Model for Generalist Gaming Agents",
+        "paper_link": "https://arxiv.org/pdf/2601.02427"
+      }
+    ]
+  },
+  {
+    "video_id": 238,
+    "video_title": "[238]. Drifting：NeurIPS 2026 Oral，1 步生成打 250 步扩散，把生成模型变成一次前向，论文阅读【每天一个宝藏论文】",
+    "bvid": "BV1ZusE6LE4P",
+    "papers": [
+      {
+        "paper_title": "Generative Modeling via Drifting",
+        "paper_link": "https://arxiv.org/pdf/2602.04770"
+      }
+    ]
+  },
+  {
+    "video_id": 237,
+    "video_title": "[237]. GPT-6 Astra：System Card 阅读【每天一个宝藏论文】",
+    "bvid": "BV1o2Wk65EKf",
+    "papers": [
+      {
+        "paper_title": "GPT-6 Astra System Card",
+        "paper_link": "https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf"
+      }
+    ]
+  },
+  {
+    "video_id": 236,
+    "video_title": "[236]. OmniRetarget：ICRA 2026 最佳论文，人类动作变机器人训练数据，宇树 G1 零样本跑酷搬箱子，论文阅读【每天一个宝藏论文】",
+    "bvid": "BV1L7Wq6fEUP",
+    "papers": [
+      {
+        "paper_title": "OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction",
+        "paper_link": "https://arxiv.org/pdf/2509.26633"
+      }
+    ]
+  },
+  {
+    "video_id": 235,
+    "video_title": "[235]. Don't Read Everything：EMNLP 2026 最佳论文，只改线性注意力的读取端，论文阅读【每天一个宝藏论文】",
+    "bvid": "BV1RjW26nEL3",
+    "papers": [
+      {
+        "paper_title": "Don't Read Everything: A Curvature-Conditioned Query for Linear Attention",
+        "paper_link": "https://arxiv.org/pdf/2606.01294"
+      }
+    ]
+  },
+  {
+    "video_id": 234,
+    "video_title": "[234]. GLM-5.4：Loop Transformer 架构阅读，和DS1017打得有来有回，还是有雷霆大思考【每天一个宝藏论文】",
+    "bvid": "BV1djW26HEVb",
+    "papers": [
+      {
+        "paper_title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+        "paper_link": "https://z.ai/blog/glm-5.4?lang=en"
+      }
+    ]
+  },
+  {
+    "video_id": 233,
+    "video_title": "[233]. Claude Opus 5.5：System Card 阅读【每天一个宝藏论文】",
+    "bvid": "BV15jW26HE1J",
+    "papers": [
+      {
+        "paper_title": "System Card: Claude Opus 5.5",
+        "paper_link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf"
+      }
+    ]
+  },
+  {
+    "video_id": 232,
+    "video_title": "[232]. CoT 忠实度：研究探针检查发现思维链与内部策略经常不一致，论文精读【每天一个宝藏论文】",
+    "bvid": "BV14bWH6KE6y",
+    "papers": [
+      {
+        "paper_title": "MAKING LLMS SAY WHAT THEY THINK: MEASURING AND IMPROVING COT-INTERPRETABILITY ALIGNMENT",
+        "paper_link": "https://arxiv.org/pdf/2609.38972"
+      }
+    ]
+  },
+  {
+    "video_id": 231,
+    "video_title": "[231]. dLLM KV Quantization：扩散大模型 KV Cache 量化，先重建揭示轨迹再定精度，论文精读【每天一个宝藏论文】",
+    "bvid": "BV1Qk4n6EEVw",
+    "papers": [
+      {
+        "paper_title": "KV Cache Quantization for Diffusion Language Models",
+        "paper_link": "https://arxiv.org/pdf/2610.39853"
+      }
+    ]
+  },
+  {
+    "video_id": 230,
+    "video_title": "[230]. Muon 稳定边缘：Muon 超经典稳定阈值十几倍仍能稳定训练，论文精读【每天一个宝藏论文】",
+    "bvid": "BV1tS4n6CEdi",
+    "papers": [
+      {
+        "paper_title": "Muon Operates Beyond the Edge of Stability",
+        "paper_link": "https://arxiv.org/pdf/2610.24305"
+      }
+    ]
+  },
+  {
+    "video_id": 229,
+    "video_title": "[229]. LMs Improve LMs：让大模型自己提训练改进方案，研究世界模型当奖励，论文精读【每天一个宝藏论文】",
+    "bvid": "BV1tS4n6CEeG",
+    "papers": [
+      {
+        "paper_title": "Language Models Learn to Improve Language Models",
+        "paper_link": "https://arxiv.org/pdf/2610.23344"
+      }
+    ]
+  },
+  {
+    "video_id": 228,
+    "video_title": "[228]. Single Algorithm Training：一个算法训完整个基座，预训练 SFT RL 不再分阶段，论文精读【每天一个宝藏论文】",
+    "bvid": "BV1bS4n6CEc7",
+    "papers": [
+      {
+        "paper_title": "Training Foundation Models with a Single Algorithm",
+        "paper_link": "https://arxiv.org/pdf/2610.40564"
+      }
+    ]
+  },
+  {
     "video_id": 227,
     "video_title": "[227]. LSA：把 KV 压进隐空间再选块，GLM 测试 prefill 提速 22.7 倍，论文精读【每天一个宝藏论文】",
     "bvid": "BV1tS4n6CEMJ",
