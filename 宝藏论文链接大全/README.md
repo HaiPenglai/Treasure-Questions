@@ -1,4 +1,91 @@
 # 宝藏论文链接大全
+### [254]. LittleLearner：NeurIPS 2026 Oral，只学小学五年级：2B 模型的知识边界能被后训练打破吗，论文阅读【每天一个宝藏论文】
+- 观看视频：[BV1qV1XzVERN](https://www.bilibili.com/video/BV1qV1XzVERN)
+
+- 阅读论文：[LittleLearner: Language Models Under Pedagogically Controlled Knowledge Exposure](https://arxiv.org/pdf/2608.13545)
+
+---
+
+### [253]. MLSys-2026-LLM Training 1精华论文串讲：BOOST、FCP、ProTrain【每天一个宝藏论文】
+- 观看视频：[BV1Za1Qz3EWB](https://www.bilibili.com/video/BV1Za1Qz3EWB)
+
+- 阅读论文：[BOOST: BOttleneck-Optimized Scalable Training Framework for Low-Rank Large Language Models](https://proceedings.mlsys.org/paper_files/paper/2026/file/127e7093c38a45290524237be8eb39c5-Paper-Conference.pdf)
+- 阅读论文：[Unleashing Scalable Context Parallelism for Foundation Models Pre-Training via FCP](https://proceedings.mlsys.org/paper_files/paper/2026/file/e01c431bbb83153632c0dcfaf8ccda0a-Paper-Conference.pdf)
+- 阅读论文：[ProTrain: Efficient LLM Training via Automatic Memory Management](https://proceedings.mlsys.org/paper_files/paper/2026/file/56280ad5fb53967fd55e4ba1b1cfc418-Paper-Conference.pdf)
+
+---
+
+### [252]. MLSys-2026-LLM Serving 2精华论文串讲：BeamSched、ColdStart、FaaScale【每天一个宝藏论文】
+- 观看视频：[BV1Za1Qz3EqB](https://www.bilibili.com/video/BV1Za1Qz3EqB)
+
+- 阅读论文：[Locality-Aware Beam Scheduling for Efficient Test-Time Compute with a Consumer-grade GPU](https://proceedings.mlsys.org/paper_files/paper/2026/file/c74b624843218d9b6713fcf299d6d5e4-Paper-Conference.pdf)
+- 阅读论文：[Breaking the Ice: Analyzing Cold Start Latency in vLLM](https://proceedings.mlsys.org/paper_files/paper/2026/file/29416b66c2149872b9d1415a3fd2c5e0-Paper-Conference.pdf)
+- 阅读论文：[FaaScale: Unlocking Fast LLM Scaling for Serverless Inference](https://proceedings.mlsys.org/paper_files/paper/2026/file/6e32c247076c2c0fb381e022c02d2c78-Paper-Conference.pdf)
+
+---
+
+### [251]. MLSys-2026-LLM Serving 2精华论文串讲：BEAM、MorphServe、BOute【每天一个宝藏论文】
+- 观看视频：[BV1tG1MzKEr7](https://www.bilibili.com/video/BV1tG1MzKEr7)
+
+- 阅读论文：[BEAM: Joint Resource–Power Optimization for Energy-Efficient LLM Inference under SLO contraints](https://proceedings.mlsys.org/paper_files/paper/2026/file/eb3c42ddfa16d8421fdba13528107cc1-Paper-Conference.pdf)
+- 阅读论文：[MorphServe: Efficient and Workload-Aware LLM Serving via Runtime Quantized Layer Swapping and KV Cache Resizing](https://proceedings.mlsys.org/paper_files/paper/2026/file/8144a9d62e506af0fcdeac0e456b2710-Paper-Conference.pdf)
+- 阅读论文：[BOute: Cost-Efficient LLM Serving with Heterogeneous LLMs and GPUs via Multi-Objective Bayesian Optimization](https://proceedings.mlsys.org/paper_files/paper/2026/file/ed1d3d4c64dc1b95332a8cde3f2a0bdf-Paper-Conference.pdf)
+
+---
+
+### [250]. MLSys-2026-Federated精华论文串讲：DisAgg、PLayer-FL、ZeroRedundancy【每天一个宝藏论文】
+- 观看视频：[BV14m1szjEKk](https://www.bilibili.com/video/BV14m1szjEKk)
+
+- 阅读论文：[DisAgg: Distributed Aggregators for Efficient Secure Aggregation](https://proceedings.mlsys.org/paper_files/paper/2026/file/5c40a52354e95a6fc701a84cdcd97bc8-Paper-Conference.pdf)
+- 阅读论文：[PLayer-FL: A Principled Approach to Personalized Layer-wise Cross-Silo Federated Learning](https://proceedings.mlsys.org/paper_files/paper/2026/file/ca0aa7883e7dff43b6d1e44bb8c75127-Paper-Conference.pdf)
+- 阅读论文：[Zero redundancy distributed learning with differential privacy](https://proceedings.mlsys.org/paper_files/paper/2026/file/1e70ac91ad26ba5b24cf11b12a1f90fe-Paper-Conference.pdf)
+
+---
+
+### [246]. MLSys-2026-LLM Serving 1精华论文串讲：Stream2LLM、SuperInfer等5篇【每天一个宝藏论文】
+- 观看视频：[BV14F1FzGENq](https://www.bilibili.com/video/BV14F1FzGENq)
+
+- 阅读论文：[Stream2LLM: Overlap Context Streaming and Prefill for Reduced Time-to-First-Token](https://proceedings.mlsys.org/paper_files/paper/2026/file/3b3889d313ba9476c12c2d77ea66b24f-Paper-Conference.pdf)
+- 阅读论文：[SuperInfer: SLO-Aware Rotary Scheduling and Memory Management for LLM Inference on Superchips](https://proceedings.mlsys.org/paper_files/paper/2026/file/07fd64f9316f40193c6a4d87d8afa011-Paper-Conference.pdf)
+- 阅读论文：[PLA-Serve: A Prefill-Length-Aware LLM Serving System](https://proceedings.mlsys.org/paper_files/paper/2026/file/bbb7506579431a85861a05fff048d3e1-Paper-Conference.pdf)
+- 阅读论文：[TokenWeave: Efficient Compute-Communication Overlap for Distributed LLM Inference](https://proceedings.mlsys.org/paper_files/paper/2026/file/73ba81c7b25134a559c8a9c39ec1a4c3-Paper-Conference.pdf)
+- 阅读论文：[From Tokens to Layers: Redefining Stall-Free Scheduling for MoE Serving with Layered Prefill](https://proceedings.mlsys.org/paper_files/paper/2026/file/c0f460c6d63599ea870ba9db63dc96a9-Paper-Conference.pdf)
+
+---
+
+### [245]. MLSys-2026-Agentic AI 2精华论文串讲：Hippocampus、AgenticCache等5篇【每天一个宝藏论文】
+- 观看视频：[BV1H1yGzKEq3](https://www.bilibili.com/video/BV1H1yGzKEq3)
+
+- 阅读论文：[Hippocampus: An Efficient and Scalable Memory Module for Agentic AI](https://proceedings.mlsys.org/paper_files/paper/2026/file/a1d04870cf83a0f29819d66f1dfdbfcb-Paper-Conference.pdf)
+- 阅读论文：[AgenticCache: Cache-Driven Asynchronous Planning for Embodied AI Agents](https://proceedings.mlsys.org/paper_files/paper/2026/file/c66a9db149261435664284a20b6f1d42-Paper-Conference.pdf)
+- 阅读论文：[TeleRAG: Efficient Retrieval-Augmented Generation Inference with Lookahead Retrieval](https://proceedings.mlsys.org/paper_files/paper/2026/file/7fd522b89ac21009b7bbe7560a9a5add-Paper-Conference.pdf)
+- 阅读论文：[FlashAgents: Accelerating Multi-Agent LLM Systems via Streaming Prefill Overlap](https://proceedings.mlsys.org/paper_files/paper/2026/file/9a6f6e0d6781d1cb8689192408946d73-Paper-Conference.pdf)
+- 阅读论文：[Ontology-Guided Long-Term Agent Memory for Conversational RAG](https://proceedings.mlsys.org/paper_files/paper/2026/file/2fb4be70fc9668e9ec2c71b34fb127d4-Paper-Conference.pdf)
+
+---
+
+### [244]. MLSys-2026-Multimodal&Generative精华论文串讲：ContextPilot、db-SP等5篇【每天一个宝藏论文】
+- 观看视频：[BV1qnytzBE61](https://www.bilibili.com/video/BV1qnytzBE61)
+
+- 阅读论文：[ContextPilot: Fast Long-Context Inference via Context Reuse](https://proceedings.mlsys.org/paper_files/paper/2026/file/b0131b6ee02a00b03fc3320176fec8f5-Paper-Conference.pdf)
+- 阅读论文：[db-SP: Accelerating Sparse Attention for Visual Generative Models with Dual-Balanced Sequence Parallelism](https://proceedings.mlsys.org/paper_files/paper/2026/file/db988b089d8d97d0f159c15ed0be6a71-Paper-Conference.pdf)
+- 阅读论文：[SwiftGS: Algorithm and System Co-Optimization for Fast 3D Gaussian Splatting on GPUs](https://proceedings.mlsys.org/paper_files/paper/2026/file/5f96a21345c138da929e99871fda138e-Paper-Conference.pdf)
+- 阅读论文：[TriInfer: Hybrid EPD Disaggregation for Efficient Multimodal Large Language Model Inference](https://proceedings.mlsys.org/paper_files/paper/2026/file/f068c65585985c25c17f221390774ec7-Paper-Conference.pdf)
+- 阅读论文：[TiDAR: Think in Diffusion, Talk in Autoregression](https://proceedings.mlsys.org/paper_files/paper/2026/file/1367d856028f65a9555b0274db09e608-Paper-Conference.pdf)
+
+---
+
+### [243]. MLSys-2026-Agentic AI 1精华论文串讲：OSWorld-Human、VeriMoA等5篇【每天一个宝藏论文】
+- 观看视频：[BV1NByWz6EJp](https://www.bilibili.com/video/BV1NByWz6EJp)
+
+- 阅读论文：[OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents](https://proceedings.mlsys.org/paper_files/paper/2026/file/5edb57c05c81d04beb716ef1d542fe9e-Paper-Conference.pdf)
+- 阅读论文：[VeriMoA: A Mixture-of-Agents Framework for Spec-to-HDL Generation](https://proceedings.mlsys.org/paper_files/paper/2026/file/cc8c6b9d89f7a898a29f58869b238e46-Paper-Conference.pdf)
+- 阅读论文：[When Enough is Enough: Rank-Aware Early Termination for Vector Search](https://proceedings.mlsys.org/paper_files/paper/2026/file/78834433edc3291f4c6cbbd2759324db-Paper-Conference.pdf)
+- 阅读论文：[Optimizing PyTorch Inference with LLM-Based Multi-Agent Systems](https://proceedings.mlsys.org/paper_files/paper/2026/file/bd49b53516ce9ea248fb73522d71a508-Paper-Conference.pdf)
+- 阅读论文：[Matrix: Peer-to-Peer Multi-Agent Synthetic Data Generation Framework](https://proceedings.mlsys.org/paper_files/paper/2026/file/9069a8976ff06f6443e7f4172990a580-Paper-Conference.pdf)
+
+---
+
 ### [243] MiniMax-M4：2.74T MoE与昇腾 950DT 推理，技术报告原文阅读【每天一个宝藏论文】
 - 观看视频：[BV1ykkpzcEGz](https://www.bilibili.com/video/BV1ykkpzcEGz)
 

@@ -4,9 +4,113 @@
 - **使用方法**：点击**宝藏论文链接大全**文件夹可阅读所有论文，点击**观看视频**可跳转到b站视频。
 - **问题系列**：「每天一个宝藏问题」「宝藏问题动画版」「宝藏问题一口气看完」共享每日一个发布时间，统一收录在下方问题栏目，按发布时间倒序排列，新发布的在前。封面通过 `python bilibili_cover_extractor.py` 自动下载。
 - **下载方式**：点击右上角的`<>code`按钮，选择`Download Zip`。或直接`git clone`。
-- **迄今为止**：已经整理了**288**个宝藏问题`手稿`和**236**篇宝藏论文的`参考文献`。
+- **迄今为止**：已经整理了**301**个宝藏问题`手稿`和**245**篇宝藏论文的`参考文献`。
 
 ## 每天一个宝藏问题
+
+### 322. 如何同时使用DSA+MLA？【每天一个宝藏问题】
+- 观看视频：[视频BV1q51XzkEpw](https://www.bilibili.com/video/BV1q51XzkEpw)
+- 查看封面：[图片BV1q51XzkEpw](./assets/questions/BV1q51XzkEpw.jpg)
+
+[![](./assets/questions/BV1q51XzkEpw.jpg)](https://www.bilibili.com/video/BV1q51XzkEpw)
+
+---
+
+### 321. 滑动窗口注意力decode的缓存是环形的，那RoPE的位置编号也是环形的吗？【每天一个宝藏问题】
+- 观看视频：[视频BV1Za1Qz3EXv](https://www.bilibili.com/video/BV1Za1Qz3EXv)
+- 查看封面：[图片BV1Za1Qz3EXv](./assets/questions/BV1Za1Qz3EXv.jpg)
+
+[![](./assets/questions/BV1Za1Qz3EXv.jpg)](https://www.bilibili.com/video/BV1Za1Qz3EXv)
+
+---
+
+### 320. MoE容量是什么，为什么满了要丢专家任务？【每天一个宝藏问题】
+- 观看视频：[视频BV13Q1yzLEQ4](https://www.bilibili.com/video/BV13Q1yzLEQ4)
+- 查看封面：[图片BV13Q1yzLEQ4](./assets/questions/BV13Q1yzLEQ4.jpg)
+
+[![](./assets/questions/BV13Q1yzLEQ4.jpg)](https://www.bilibili.com/video/BV13Q1yzLEQ4)
+
+---
+
+### 319. Q 又不进 KV Cache，MLA 为什么还要压缩 Q？【每天一个宝藏问题】
+- 观看视频：[视频BV1bg1MzqECf](https://www.bilibili.com/video/BV1bg1MzqECf)
+- 查看封面：[图片BV1bg1MzqECf](./assets/questions/BV1bg1MzqECf.jpg)
+
+[![](./assets/questions/BV1bg1MzqECf.jpg)](https://www.bilibili.com/video/BV1bg1MzqECf)
+
+---
+
+### 318. DSA没算完整注意力，Lightning Indexer怎么知道该选谁？【每天一个宝藏问题】
+- 观看视频：[视频BV14m1szjE7M](https://www.bilibili.com/video/BV14m1szjE7M)
+- 查看封面：[图片BV14m1szjE7M](./assets/questions/BV14m1szjE7M.jpg)
+
+[![](./assets/questions/BV14m1szjE7M.jpg)](https://www.bilibili.com/video/BV14m1szjE7M)
+
+---
+
+### <3>. 无痛学会LLM强化学习：纯手稿可视化+人话版数学推导（PPO、GRPO、DPO、OPD...）【宝藏问题一口气看完】
+- 观看视频：[视频BV1BFySzaEwL](https://www.bilibili.com/video/BV1BFySzaEwL)
+- 查看封面：[图片BV1BFySzaEwL](./assets/questions/BV1BFySzaEwL.jpg)
+
+[![](./assets/questions/BV1BFySzaEwL.jpg)](https://www.bilibili.com/video/BV1BFySzaEwL)
+
+---
+
+### 317. MiniMax提出的CISPO比GRPO改进了什么？【每天一个宝藏问题】
+- 观看视频：[视频BV1BKCVzZETF](https://www.bilibili.com/video/BV1BKCVzZETF)
+- 查看封面：[图片BV1BKCVzZETF](./assets/questions/BV1BKCVzZETF.jpg)
+
+[![](./assets/questions/BV1BKCVzZETF.jpg)](https://www.bilibili.com/video/BV1BKCVzZETF)
+
+---
+
+### 316. 如何用损失掩码统一预训练、SFT和强化学习？【每天一个宝藏问题】
+- 观看视频：[视频BV1nvy6z2EXy](https://www.bilibili.com/video/BV1nvy6z2EXy)
+- 查看封面：[图片BV1nvy6z2EXy](./assets/questions/BV1nvy6z2EXy.jpg)
+
+[![](./assets/questions/BV1nvy6z2EXy.jpg)](https://www.bilibili.com/video/BV1nvy6z2EXy)
+
+---
+
+### 315. 为什么DAPO连全答对的题也要扔掉？【每天一个宝藏问题】
+- 观看视频：[视频BV16qy6zLERw](https://www.bilibili.com/video/BV16qy6zLERw)
+- 查看封面：[图片BV16qy6zLERw](./assets/questions/BV16qy6zLERw.jpg)
+
+[![](./assets/questions/BV16qy6zLERw.jpg)](https://www.bilibili.com/video/BV16qy6zLERw)
+
+---
+
+### 314. DPO 是如何让模型区分好坏回答的？【每天一个宝藏问题】
+- 观看视频：[视频BV1BJyDzqEC5](https://www.bilibili.com/video/BV1BJyDzqEC5)
+- 查看封面：[图片BV1BJyDzqEC5](./assets/questions/BV1BJyDzqEC5.jpg)
+
+[![](./assets/questions/BV1BJyDzqEC5.jpg)](https://www.bilibili.com/video/BV1BJyDzqEC5)
+
+---
+
+### 313. MiniMax M4的MOPD如何把28个专家的能力蒸馏到一个模型？【每天一个宝藏问题】
+- 观看视频：[视频BV1r1yGzKEUn](https://www.bilibili.com/video/BV1r1yGzKEUn)
+- 查看封面：[图片BV1r1yGzKEUn](./assets/questions/BV1r1yGzKEUn.jpg)
+
+[![](./assets/questions/BV1r1yGzKEUn.jpg)](https://www.bilibili.com/video/BV1r1yGzKEUn)
+
+---
+
+### 312. NSA和DSA有什么区别？【每天一个宝藏问题】
+- 观看视频：[视频BV1ZcybzgE23](https://www.bilibili.com/video/BV1ZcybzgE23)
+- 查看封面：[图片BV1ZcybzgE23](./assets/questions/BV1ZcybzgE23.jpg)
+
+[![](./assets/questions/BV1ZcybzgE23.jpg)](https://www.bilibili.com/video/BV1ZcybzgE23)
+
+---
+
+### 311. 为什么GSPO要按整段回答裁剪？【每天一个宝藏问题】
+- 观看视频：[视频BV1sByWz6EfE](https://www.bilibili.com/video/BV1sByWz6EfE)
+- 查看封面：[图片BV1sByWz6EfE](./assets/questions/BV1sByWz6EfE.jpg)
+
+[![](./assets/questions/BV1sByWz6EfE.jpg)](https://www.bilibili.com/video/BV1sByWz6EfE)
+
+---
 
 ### 310. 如何可视化 DeepSeek MLA？（新版）【每天一个宝藏问题】
 - 观看视频：[视频BV1xusS62E35](https://www.bilibili.com/video/BV1xusS62E35)
@@ -2500,6 +2604,78 @@
 
 ## 每天一个宝藏论文
 
+### [254]. LittleLearner：NeurIPS 2026 Oral，只学小学五年级：2B 模型的知识边界能被后训练打破吗，论文阅读【每天一个宝藏论文】
+- 观看视频：[视频BV1qV1XzVERN](https://www.bilibili.com/video/BV1qV1XzVERN)
+- 查看封面：[图片BV1qV1XzVERN](./assets/papers/BV1qV1XzVERN.jpg)
+
+[![](./assets/papers/BV1qV1XzVERN.jpg)](https://www.bilibili.com/video/BV1qV1XzVERN)
+
+---
+
+### [253]. MLSys-2026-LLM Training 1精华论文串讲：BOOST、FCP、ProTrain【每天一个宝藏论文】
+- 观看视频：[视频BV1Za1Qz3EWB](https://www.bilibili.com/video/BV1Za1Qz3EWB)
+- 查看封面：[图片BV1Za1Qz3EWB](./assets/papers/BV1Za1Qz3EWB.jpg)
+
+[![](./assets/papers/BV1Za1Qz3EWB.jpg)](https://www.bilibili.com/video/BV1Za1Qz3EWB)
+
+---
+
+### [252]. MLSys-2026-LLM Serving 2精华论文串讲：BeamSched、ColdStart、FaaScale【每天一个宝藏论文】
+- 观看视频：[视频BV1Za1Qz3EqB](https://www.bilibili.com/video/BV1Za1Qz3EqB)
+- 查看封面：[图片BV1Za1Qz3EqB](./assets/papers/BV1Za1Qz3EqB.jpg)
+
+[![](./assets/papers/BV1Za1Qz3EqB.jpg)](https://www.bilibili.com/video/BV1Za1Qz3EqB)
+
+---
+
+### [251]. MLSys-2026-LLM Serving 2精华论文串讲：BEAM、MorphServe、BOute【每天一个宝藏论文】
+- 观看视频：[视频BV1tG1MzKEr7](https://www.bilibili.com/video/BV1tG1MzKEr7)
+- 查看封面：[图片BV1tG1MzKEr7](./assets/papers/BV1tG1MzKEr7.jpg)
+
+[![](./assets/papers/BV1tG1MzKEr7.jpg)](https://www.bilibili.com/video/BV1tG1MzKEr7)
+
+---
+
+### [250]. MLSys-2026-Federated精华论文串讲：DisAgg、PLayer-FL、ZeroRedundancy【每天一个宝藏论文】
+- 观看视频：[视频BV14m1szjEKk](https://www.bilibili.com/video/BV14m1szjEKk)
+- 查看封面：[图片BV14m1szjEKk](./assets/papers/BV14m1szjEKk.jpg)
+
+[![](./assets/papers/BV14m1szjEKk.jpg)](https://www.bilibili.com/video/BV14m1szjEKk)
+
+---
+
+### [246]. MLSys-2026-LLM Serving 1精华论文串讲：Stream2LLM、SuperInfer等5篇【每天一个宝藏论文】
+- 观看视频：[视频BV14F1FzGENq](https://www.bilibili.com/video/BV14F1FzGENq)
+- 查看封面：[图片BV14F1FzGENq](./assets/papers/BV14F1FzGENq.jpg)
+
+[![](./assets/papers/BV14F1FzGENq.jpg)](https://www.bilibili.com/video/BV14F1FzGENq)
+
+---
+
+### [245]. MLSys-2026-Agentic AI 2精华论文串讲：Hippocampus、AgenticCache等5篇【每天一个宝藏论文】
+- 观看视频：[视频BV1H1yGzKEq3](https://www.bilibili.com/video/BV1H1yGzKEq3)
+- 查看封面：[图片BV1H1yGzKEq3](./assets/papers/BV1H1yGzKEq3.jpg)
+
+[![](./assets/papers/BV1H1yGzKEq3.jpg)](https://www.bilibili.com/video/BV1H1yGzKEq3)
+
+---
+
+### [244]. MLSys-2026-Multimodal&Generative精华论文串讲：ContextPilot、db-SP等5篇【每天一个宝藏论文】
+- 观看视频：[视频BV1qnytzBE61](https://www.bilibili.com/video/BV1qnytzBE61)
+- 查看封面：[图片BV1qnytzBE61](./assets/papers/BV1qnytzBE61.jpg)
+
+[![](./assets/papers/BV1qnytzBE61.jpg)](https://www.bilibili.com/video/BV1qnytzBE61)
+
+---
+
+### [243]. MLSys-2026-Agentic AI 1精华论文串讲：OSWorld-Human、VeriMoA等5篇【每天一个宝藏论文】
+- 观看视频：[视频BV1NByWz6EJp](https://www.bilibili.com/video/BV1NByWz6EJp)
+- 查看封面：[图片BV1NByWz6EJp](./assets/papers/BV1NByWz6EJp.jpg)
+
+[![](./assets/papers/BV1NByWz6EJp.jpg)](https://www.bilibili.com/video/BV1NByWz6EJp)
+
+---
+
 ### [243] MiniMax-M4：2.74T MoE与昇腾 950DT 推理，技术报告原文阅读【每天一个宝藏论文】
 - 观看视频：[视频BV1ykkpzcEGz](https://www.bilibili.com/video/BV1ykkpzcEGz)
 - 查看封面：[图片BV1ykkpzcEGz](./assets/papers/BV1ykkpzcEGz.jpg)
@@ -4448,4 +4624,10 @@
 
 ## 其他
 
-*暂无视频*
+### 突发：DeepSeek-12-14，昇腾联合训练。架构图阅读
+- 观看视频：[视频BV1fZC9z5Eq3](https://www.bilibili.com/video/BV1fZC9z5Eq3)
+- 查看封面：[图片BV1fZC9z5Eq3](./assets/others/BV1fZC9z5Eq3.jpg)
+
+[![](./assets/others/BV1fZC9z5Eq3.jpg)](https://www.bilibili.com/video/BV1fZC9z5Eq3)
+
+---

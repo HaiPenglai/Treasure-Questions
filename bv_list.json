@@ -1,5 +1,143 @@
 [
   {
+    "bvid": "BV1qV1XzVERN",
+    "title": "[254]. LittleLearner：NeurIPS 2026 Oral，只学小学五年级：2B 模型的知识边界能被后训练打破吗，论文阅读【每天一个宝藏论文】",
+    "created": 1797336000,
+    "pic": "http://i1.hdslb.com/bfs/archive/042c1e501af14b9bad4623e1b2238b019bb39713.png"
+  },
+  {
+    "bvid": "BV1q51XzkEpw",
+    "title": "322. 如何同时使用DSA+MLA？【每天一个宝藏问题】",
+    "created": 1797336000,
+    "pic": "http://i0.hdslb.com/bfs/archive/e75c62f65ed03e303ef259900af6c9b87d407852.png"
+  },
+  {
+    "bvid": "BV1fZC9z5Eq3",
+    "title": "突发：DeepSeek-12-14，昇腾联合训练。架构图阅读",
+    "created": 1797252976,
+    "pic": "http://i2.hdslb.com/bfs/archive/9cb7f53ef31667f1fc0fce6e853c97296c338711.jpg"
+  },
+  {
+    "bvid": "BV1Za1Qz3EWB",
+    "title": "[253]. MLSys-2026-LLM Training 1精华论文串讲：BOOST、FCP、ProTrain【每天一个宝藏论文】",
+    "created": 1797249600,
+    "pic": "http://i2.hdslb.com/bfs/archive/785b38b227b4e88da35f67d8f30986322e0ac041.png"
+  },
+  {
+    "bvid": "BV1Za1Qz3EXv",
+    "title": "321. 滑动窗口注意力decode的缓存是环形的，那RoPE的位置编号也是环形的吗？【每天一个宝藏问题】",
+    "created": 1797249600,
+    "pic": "http://i1.hdslb.com/bfs/archive/59d452c89b40c5049e59dd41050d4c9e71f67e65.png"
+  },
+  {
+    "bvid": "BV1Za1Qz3EqB",
+    "title": "[252]. MLSys-2026-LLM Serving 2精华论文串讲：BeamSched、ColdStart、FaaScale【每天一个宝藏论文】",
+    "created": 1797163200,
+    "pic": "http://i1.hdslb.com/bfs/archive/6d728e164b445baca59c6f4d7b13fa9212566691.png"
+  },
+  {
+    "bvid": "BV13Q1yzLEQ4",
+    "title": "320. MoE容量是什么，为什么满了要丢专家任务？【每天一个宝藏问题】",
+    "created": 1797163200,
+    "pic": "http://i2.hdslb.com/bfs/archive/a44f02f6ec1b86b2d341c254a44099e14ed56b55.png"
+  },
+  {
+    "bvid": "BV1bg1MzqECf",
+    "title": "319. Q 又不进 KV Cache，MLA 为什么还要压缩 Q？【每天一个宝藏问题】",
+    "created": 1797076800,
+    "pic": "http://i0.hdslb.com/bfs/archive/2b294d57c7a9fb72fecb3f449a0d3043b7a0b9e2.png"
+  },
+  {
+    "bvid": "BV1tG1MzKEr7",
+    "title": "[251]. MLSys-2026-LLM Serving 2精华论文串讲：BEAM、MorphServe、BOute【每天一个宝藏论文】",
+    "created": 1797076800,
+    "pic": "http://i2.hdslb.com/bfs/archive/86986b4d8ce526be91337feee9b75126430474e7.png"
+  },
+  {
+    "bvid": "BV14m1szjE7M",
+    "title": "318. DSA没算完整注意力，Lightning Indexer怎么知道该选谁？【每天一个宝藏问题】",
+    "created": 1796990400,
+    "pic": "http://i2.hdslb.com/bfs/archive/b4a02ce78ec87234208648554ba58d4f25abeb6c.png"
+  },
+  {
+    "bvid": "BV14m1szjEKk",
+    "title": "[250]. MLSys-2026-Federated精华论文串讲：DisAgg、PLayer-FL、ZeroRedundancy【每天一个宝藏论文】",
+    "created": 1796990400,
+    "pic": "http://i2.hdslb.com/bfs/archive/077842da78b169f9963dea4a8c26038094750e6b.png"
+  },
+  {
+    "bvid": "BV1BFySzaEwL",
+    "title": "<3>. 无痛学会LLM强化学习：纯手稿可视化+人话版数学推导（PPO、GRPO、DPO、OPD...）【宝藏问题一口气看完】",
+    "created": 1796904000,
+    "pic": "http://i2.hdslb.com/bfs/archive/4eae6af1ee4eb042fbd784df33fc9e2306227001.jpg"
+  },
+  {
+    "bvid": "BV1BKCVzZETF",
+    "title": "317. MiniMax提出的CISPO比GRPO改进了什么？【每天一个宝藏问题】",
+    "created": 1796903700,
+    "pic": "http://i2.hdslb.com/bfs/archive/50255bbd1765a008d892b72ec1d06d35d3339480.png"
+  },
+  {
+    "bvid": "BV1nvy6z2EXy",
+    "title": "316. 如何用损失掩码统一预训练、SFT和强化学习？【每天一个宝藏问题】",
+    "created": 1796817600,
+    "pic": "http://i0.hdslb.com/bfs/archive/55635850505640e8a7036bf9d5ddddfe123d6f3f.png"
+  },
+  {
+    "bvid": "BV16qy6zLERw",
+    "title": "315. 为什么DAPO连全答对的题也要扔掉？【每天一个宝藏问题】",
+    "created": 1796731200,
+    "pic": "http://i1.hdslb.com/bfs/archive/41217ea0e5c2de5004d91b7b30a49ba23e8a3aa5.png"
+  },
+  {
+    "bvid": "BV14F1FzGENq",
+    "title": "[246]. MLSys-2026-LLM Serving 1精华论文串讲：Stream2LLM、SuperInfer等5篇【每天一个宝藏论文】",
+    "created": 1796644800,
+    "pic": "http://i0.hdslb.com/bfs/archive/1a6a7d039d6aa5485ffbe74ca66ec32b6b6359ee.png"
+  },
+  {
+    "bvid": "BV1BJyDzqEC5",
+    "title": "314. DPO 是如何让模型区分好坏回答的？【每天一个宝藏问题】",
+    "created": 1796644800,
+    "pic": "http://i0.hdslb.com/bfs/archive/ebb18e3cd0baad03905b767b3a8d83e8b28d9751.png"
+  },
+  {
+    "bvid": "BV1r1yGzKEUn",
+    "title": "313. MiniMax M4的MOPD如何把28个专家的能力蒸馏到一个模型？【每天一个宝藏问题】",
+    "created": 1796558400,
+    "pic": "http://i2.hdslb.com/bfs/archive/44fc680da109d60b767f9ac1350e102fe488955a.png"
+  },
+  {
+    "bvid": "BV1H1yGzKEq3",
+    "title": "[245]. MLSys-2026-Agentic AI 2精华论文串讲：Hippocampus、AgenticCache等5篇【每天一个宝藏论文】",
+    "created": 1796558400,
+    "pic": "http://i2.hdslb.com/bfs/archive/c0216afc7857143faa2e40e04d66b65e5598ac1e.png"
+  },
+  {
+    "bvid": "BV1qnytzBE61",
+    "title": "[244]. MLSys-2026-Multimodal&Generative精华论文串讲：ContextPilot、db-SP等5篇【每天一个宝藏论文】",
+    "created": 1796472000,
+    "pic": "http://i0.hdslb.com/bfs/archive/71c1fcb5c0a5da184f78285f6f917a2fa367f537.png"
+  },
+  {
+    "bvid": "BV1ZcybzgE23",
+    "title": "312. NSA和DSA有什么区别？【每天一个宝藏问题】",
+    "created": 1796472000,
+    "pic": "http://i2.hdslb.com/bfs/archive/f415542c1bf047b8e9e21697e54bd9467995f656.png"
+  },
+  {
+    "bvid": "BV1sByWz6EfE",
+    "title": "311. 为什么GSPO要按整段回答裁剪？【每天一个宝藏问题】",
+    "created": 1796385600,
+    "pic": "http://i2.hdslb.com/bfs/archive/493847c40c85c3e0a745dbf677cc8120a5245c12.png"
+  },
+  {
+    "bvid": "BV1NByWz6EJp",
+    "title": "[243]. MLSys-2026-Agentic AI 1精华论文串讲：OSWorld-Human、VeriMoA等5篇【每天一个宝藏论文】",
+    "created": 1796385600,
+    "pic": "http://i1.hdslb.com/bfs/archive/9af92e0c829c9c8a2c62344c3736ba58b9b6b755.png"
+  },
+  {
     "bvid": "BV1ykkpzcEGz",
     "title": "[243] MiniMax-M4：2.74T MoE与昇腾 950DT 推理，技术报告原文阅读【每天一个宝藏论文】",
     "created": 1796366663,
